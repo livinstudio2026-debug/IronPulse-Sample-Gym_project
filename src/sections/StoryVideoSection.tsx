@@ -102,7 +102,7 @@ export default function StoryVideoSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative h-[120vh] sm:h-[110vh] w-screen overflow-hidden bg-black"
+      className="relative h-screen w-screen overflow-hidden bg-black"
     >
       {/* Video wrapper */}
       <div
